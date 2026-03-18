@@ -1,0 +1,279 @@
+/* ==========================================
+   Calculate.css - CSS ร่วมสำหรับหน้าคำนวณทุกหน้า
+   ใช้โดย: BMI.js, BMR.js, CAR.js
+   ========================================== */
+
+/* Container หลักของแต่ละหน้า */
+.calc-container {
+  width: 100%;
+}
+
+/* หัวหน้าหน้า */
+.calc-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* สูตรคำนวณ */
+.calc-formula {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 1.25rem;
+}
+
+/* Card ห่อ form และผลลัพธ์ */
+.calc-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+/* ===== Form Fields ===== */
+.field {
+  margin-bottom: 14px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+/* Input text/number */
+.field input[type="number"],
+.field input[type="text"] {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: 'Sarabun', sans-serif;
+  font-size: 14px;
+  color: #111827;
+  background: white;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.field input:focus {
+  border-color: #1a56db;
+  box-shadow: 0 0 0 3px rgba(26, 86, 219, 0.1);
+}
+
+/* Select dropdown */
+.field select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: 'Sarabun', sans-serif;
+  font-size: 14px;
+  color: #111827;
+  background: white;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.field select:focus {
+  border-color: #1a56db;
+}
+
+/* Radio group */
+.radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #111827;
+  cursor: pointer;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+/* ===== ปุ่มคำนวณ ===== */
+.calc-btn {
+  width: 100%;
+  background-color: #1a56db;  /* สีน้ำเงิน */
+  color: white;
+  border: none;
+  padding: 11px;
+  border-radius: 8px;
+  font-family: 'Sarabun', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  margin-top: 4px;
+}
+
+.calc-btn:hover {
+  background-color: #1649c7;
+}
+
+.calc-btn:active {
+  background-color: #1341b3;
+}
+
+/* ===== ข้อความ Error ===== */
+.calc-error {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: #fef2f2;
+  border-radius: 6px;
+  border-left: 3px solid #ef4444;
+}
+
+/* ===== กล่องผลลัพธ์ ===== */
+.result-box {
+  background: #f0f7ff;         /* พื้นหลังฟ้าอ่อน */
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-top: 14px;
+  border-left: 3px solid #1a56db; /* เส้นซ้ายสีน้ำเงิน */
+}
+
+/* Label เหนือค่าผลลัพธ์ */
+.result-label {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+/* ค่าตัวเลขหลัก */
+.result-value {
+  font-size: 30px;
+  font-weight: 700;
+  color: #1a56db;
+}
+
+/* หน่วยข้างหลังตัวเลข */
+.result-unit {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+/* หมายเหตุ/สูตรที่ใช้ */
+.result-note {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+/* สถานะ BMI */
+.result-status {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* ===== BMI Bar ===== */
+/* แถบสีสเปกตรัม BMI */
+.bmi-bar {
+  height: 10px;
+  border-radius: 5px;
+  /* ไล่สีจากน้ำเงิน → เขียว → เหลือง → ส้ม → แดง */
+  background: linear-gradient(to right, #3b82f6 0%, #22c55e 30%, #eab308 55%, #f97316 75%, #ef4444 100%);
+  margin: 12px 0 4px;
+  position: relative;
+}
+
+/* จุดบอกตำแหน่ง BMI บนแถบ */
+.bmi-indicator {
+  position: absolute;
+  top: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: white;
+  border: 3px solid #1a56db; /* สีกรอบเปลี่ยนตาม category */
+  transform: translateX(-50%);
+  box-shadow: 0 0 0 2px rgba(26, 86, 219, 0.2);
+  transition: left 0.4s ease; /* เคลื่อนแบบ animate */
+}
+
+/* label ใต้แถบ BMI */
+.bmi-bar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+/* ===== ตาราง BMI ===== */
+.bmi-table {
+  width: 100%;
+  font-size: 13px;
+  border-collapse: collapse;
+}
+
+.bmi-table tr:nth-child(odd) {
+  background: #f9fafb;
+}
+
+.bmi-table td {
+  padding: 7px 10px;
+}
+
+.bmi-table td:last-child {
+  font-weight: 500;
+}
+
+/* ===== Section label ===== */
+.section-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+/* ===== Mini Cards (กริดผลลัพธ์) ===== */
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.mini-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.mini-label {
+  font-size: 11px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.mini-val {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.mini-unit {
+  font-size: 11px;
+  color: #9ca3af;
+  font-weight: 400;
+}

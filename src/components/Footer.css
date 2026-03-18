@@ -1,0 +1,46 @@
+/* ==========================================
+   Footer.css - สไตล์ Footer
+   พื้นหลังสีน้ำเงิน ตัวอักษรสีขาว
+   จัดตำแหน่งกลาง (center)
+   ========================================== */
+
+.footer {
+  background-color: #1a56db;  /* สีน้ำเงินเดียวกับ Navbar */
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;         /* ตัวหนังสืออยู่กลาง */
+  padding: 18px 1rem;
+  line-height: 1.9;
+}
+
+/* ข้อความลิขสิทธิ์ */
+.footer-copy {
+  font-size: 13px;
+}
+
+/* ชื่อผู้สร้าง */
+.footer-creator {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+/* wrapper ปุ่ม */
+.footer-btn-wrap {
+  margin-top: 10px;
+}
+
+/* ปุ่มกลับหน้าแรก */
+.footer-btn {
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+  padding: 6px 20px;
+  border-radius: 20px;   /* ทรงกลมมน */
+  cursor: pointer;
+  font-family: 'Sarabun', sans-serif;
+  font-size: 13px;
+  transition: background 0.15s;
+}
+
+.footer-btn:hover {
+  background-color: rgba(255, 255, 255, 0.28);
+}

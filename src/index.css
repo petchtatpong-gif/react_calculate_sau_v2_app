@@ -1,0 +1,21 @@
+/* ==========================================
+   index.css - Global Styles
+   กำหนดสไตล์พื้นฐานสำหรับทั้งแอป
+   ========================================== */
+
+/* Reset และ Box Model */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ฟอนต์หลักของแอป ใช้ Sarabun รองรับภาษาไทย */
+body {
+  font-family: 'Sarabun', 'Segoe UI', sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+/* ดึงฟอนต์ Sarabun จาก Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap');

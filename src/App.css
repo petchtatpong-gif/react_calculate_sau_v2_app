@@ -1,0 +1,21 @@
+/* ==========================================
+   App.css - Layout หลักของแอป
+   จัดให้ Footer ติดด้านล่างเสมอ (sticky footer)
+   ========================================== */
+
+/* wrapper ครอบทั้งแอป ใช้ flexbox แนวตั้ง */
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* สูงอย่างน้อยเต็มหน้าจอ */
+}
+
+/* main content ขยายเต็มพื้นที่ที่เหลือ
+   ทำให้ footer ติดล่างสุดเสมอแม้เนื้อหาน้อย */
+.app-main {
+  flex: 1;
+  padding: 2rem 1rem;
+  max-width: 760px;
+  margin: 0 auto;
+  width: 100%;
+}

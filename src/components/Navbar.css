@@ -1,0 +1,66 @@
+/* ==========================================
+   Navbar.css - สไตล์ Navigation Bar
+   สีพื้นหลังน้ำเงิน ตัวอักษรสีขาว
+   ========================================== */
+
+/* Navbar หลัก */
+.navbar {
+  background-color: #1a56db;       /* สีน้ำเงินหลัก */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;  /* Brand ซ้าย, Links ขวา */
+  padding: 0 1.5rem;
+  height: 56px;
+  box-shadow: 0 2px 8px rgba(26, 86, 219, 0.3); /* เงาด้านล่าง */
+  position: sticky;  /* ติดด้านบนเมื่อ scroll */
+  top: 0;
+  z-index: 100;
+}
+
+/* ชื่อแบรนด์ */
+.navbar-brand {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* กลุ่มลิงก์เมนู */
+.navbar-links {
+  display: flex;
+  gap: 4px;
+}
+
+/* ลิงก์เมนูแต่ละอัน */
+.nav-item {
+  color: rgba(255, 255, 255, 0.85); /* ขาวโปร่งแสง */
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+/* hover state */
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+/* active state - เมนูที่กำลังใช้งาน */
+.nav-item.active {
+  background-color: rgba(255, 255, 255, 0.22);
+  color: white;
+}
+
+/* Responsive: หน้าจอเล็กลด padding */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 0.75rem;
+  }
+  .nav-item {
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+}
